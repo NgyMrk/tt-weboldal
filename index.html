@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechnoTray</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo1.png" width="210" height="70" decoding="sync" fetchpriority="high">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <span>Professzionális kábeltálca rendszerek</span>
+            <span>Műszaki ügyfélszolgálat: +36 70 940 5276</span>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+            <img src="logo.png" alt="TechnoTray logó"></a>
+            <nav class="main-nav">
+                <a href="index.html" class="active">Kezdőlap</a>
+                <a href="rolunk.html">Rólunk</a>
+                <a href="termekek.html">Termékeink</a>
+                <a href="bim-3d.html">BIM & 3D</a>
+                <a href="gyik.html">GYIK</a>
+                <a href="kapcsolat.html">Kapcsolat</a>
+            </nav>
+            <button class="cart-btn" onclick="toggleModal()">
+                Ajánlatkérő (<span id="cart-count">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+<!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-inner">
+            <h1 class="hero-slogan">Mérnöki megoldások.<br> Valódi érték.</h1>
+        </div>
+    </section>
+
+    <!-- Kiemelt előnyök sáv (EAE stílusú struktúra) -->
+    <section class="features-bar">
+        <div class="feature-item">
+            <strong>MSZ EN 61537 Szabvány</strong>
+            <span>Tanúsított nagy teherbírású rendszerek</span>
+        </div>
+        <div class="feature-item">
+            <strong>Mérnöki Tervezés</strong>
+            <span>Egyedi méretezés és engedélyeztetés</span>
+        </div>
+        <div class="feature-item">
+            <strong>Raktárkészletről</strong>
+            <span>Gyors kiszállítás az ország egész területén</span>
+        </div>
+    </section>
+<!-- Kiemelt Termékcsoportok -->
+    <section class="container">
+        <div class="section-header">
+            <h2>Fő Megoldási Területeink</h2>
+            <div class="accent-line"></div>
+        </div>
+        <div class="overview-grid">
+            <div class="overview-card">
+                <h3>Kábeltálca Rendszerek</h3>
+                <p>Perforált és telefenekű kábelvezető tálcák sendzimir-, tűzihorganyzott és saválló kivitelben, teljes idomválasztékkal.</p>
+                <a href="termekek.html" class="text-link">Tovább a termékekhez &rarr;</a>
+            </div>
+            <div class="overview-card">
+                <h3>Kábeltálca Idomok
+                </h3>
+                </p>90°-os ívek, T-elágazások, keresztidomok, függőleges felszállók és irányváltók a precíz és akadálymentes nyomvonal-vezetéshez.</p>
+                <a href="termekek.html" class="text-link">Tovább a termékekhez &rarr;</a>
+            </div>
+            <div class="overview-card">
+                <h3>Tartókonzolok és Rögzítés</h3>
+                <p>Fali konzolok, mennyezeti függesztők, C-profilok és E30–E90 tűzállósági minősítésű rendszerelemek a gyors szerelésért.</p>
+                <a href="termekek.html" class="text-link">Tovább a termékekhez &rarr;</a>
+            </div>
+        </div>
+    </section>
+          
+        <div class="section-header">
+  
+
+    <!-- Hírek és Pályázatok Szekció -->
+    <section class="news-section">
+        <div class="container" style="margin-bottom: 0;">
+            <div class="section-header">
+                <h2>Hírek, Pályázatok és Szakmai Cikkek</h2>
+                <div class="accent-line"></div>
+            </div>
+            <!-- Ide töltődnek be automatikusan a hírek a hirek.js fájlból -->
+            <div class="news-grid" id="news-container"></div>
+        </div>
+    </section>
+
+    <div id="modal-container"></div>
+
+    <footer>
+        <div class="footer-inner">
+            <div>
+                <a href="index.html" class="logo">
+                    <img src="logo.png" alt="TechnoTray logó"></a>
+                <p style="margin-top: 10px; max-width: 350px;">A kábelvezetés biztos pontja.</p>
+            </div>
+            <div>
+                <h4>Gyorsmenü</h4>
+                <p><a href="index.html">Kezdőlap</a></p>
+                <p><a href="rolunk.html">Rólunk</a></p>
+                <p><a href="termekek.html">Termékeink</a></p>
+                <a href="bim-3d.html">BIM & 3D</a>
+                <a href="gyik.html">GYIK</a>
+                <p><a href="kapcsolat.html">Kapcsolat</a></p>
+            </div>
+            <div>
+                <h4>Elérhetőség</h4>
+                <p>4271 Mikepércs Ipartelep utca 1</p>
+                <p>E-mail: info@technosolar.hu</p>
+                <p>Tel.: +36 70 940 5276</p>
+                <div class="footer-social">
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="TechnoTray Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M13.5 22v-8.2h2.7l.4-3.2h-3.1V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V22h3.3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="TechnoTray Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="footer-social-handle">@technotray</a>
+                    </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 TechnoSolar Kft. – Minden jog fenntartva.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="hirek.js"></script>
+    <script src="hirek.js"></script>
+    <script>
+        const newsContainer = document.getElementById('news-container');
+        if (newsContainer && typeof hirekLista !== 'undefined') {
+            newsContainer.innerHTML = hirekLista.map(hir => `
+                <article class="news-card">
+                    <a href="${hir.url}" target="_blank" rel="noopener" class="news-img" style="display: block; overflow: hidden;">
+                        <img src="${hir.kepUrl}" alt="${hir.cim}" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                    </a>
+                    <div class="news-body">
+                        <span class="news-date">${hir.kategoria}</span>
+                        <h3>
+                            <a href="${hir.url}" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">
+                                ${hir.cim}
+                            </a>
+                        </h3>
+                        <p>${hir.leiras}</p>
+                        <a href="${hir.url}" target="_blank" rel="noopener" class="text-link">${hir.linkSzoveg} &rarr;</a>
+                    </div>
+                </article>
+            `).join('');
+        }
+    </script>
+</body>
+</html>
